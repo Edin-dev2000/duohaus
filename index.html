@@ -112,8 +112,8 @@ img{max-width:100%;display:block}
    <a class="btn ghost" data-wa="Olá, Edison! Quero conhecer o Duo Haus e receber mais informações." href="#" target="_blank" rel="noopener">Falar com o corretor</a>
   </div>
   <div class="sold" aria-label="Unidades vendidas">
-   <div class="row"><span><b>67</b> de 173 unidades já vendidas</span><span>106 disponíveis</span></div>
-   <div class="meter"><i style="width:38.7%"></i></div>
+   <div class="row"><span><b>90</b> de 173 unidades já vendidas</span><span>83 disponíveis · atualizado em 16/12</span></div>
+   <div class="meter"><i style="width:52%"></i></div>
   </div>
   <div class="by"><img src="img/stacked-light.png" alt="Vivaz Imóveis" width="451" height="511"><span>Comercialização<br>Vivaz Imóveis · Edison Dias</span></div>
  </div>
@@ -847,7 +847,7 @@ const FAQ = [
   ['Como funciona o pagamento?', 'Pela tabela de dez/2026: entrada de 8% à vista, mensais, semestrais e uma parcela única durante a obra, e 70% financiados na entrega. Use o simulador acima para ver os valores.'],
   ['Dá para investir em locação de curta temporada?', 'O projeto foi pensado para esse perfil, e a apresentação oficial traz uma projeção de rentabilidade em torno de 1,1% ao mês no cenário base. É uma projeção, não uma garantia, e a locação segue as regras do condomínio.'],
   ['Quem constrói?', 'Realização e construção da Casa 7, com arquitetura e interiores da VT Arq, de Victor Tomé. A incorporação está registrada sob R.03/M.122.224 no CRI de Rio Verde.'],
-  ['Quantas unidades ainda estão disponíveis?', 'Das 173 unidades, 67 já foram vendidas e 106 estavam disponíveis na última atualização do espelho de vendas. Fale com o corretor para ver a disponibilidade em tempo real.']
+  ['Quantas unidades ainda estão disponíveis?', 'Das 173 unidades, 90 já foram vendidas e 83 estavam disponíveis na atualização de 16/12/2026 da tabela de vendas. Fale com o corretor para ver a disponibilidade em tempo real.']
 ];
 $('#faqList').innerHTML = FAQ.map(([q, a]) => `<details><summary>${q}</summary><p>${a}</p></details>`).join('');
 
@@ -892,7 +892,7 @@ document.addEventListener('pointermove', e => { const g = e.target.closest && e.
     {k: ['lazer', 'piscina', 'academia', 'rooftop', 'spa', 'sauna', 'massagem', 'zen', 'gourmet', 'coworking', 'festa', 'market', 'lavanderia'], a: () => 'São dois andares de lazer:\n• Rooftop (18º): Vibe Pool, deck com ofurô, academia de 103 m², sauna, Pausa Fria, massagem, Espaço Zen e Living Room.\n• Life Hub (2º): gourmet, jogos, varanda de festas, coworking, mini market, lavanderia, Espaço Mulher e Pet Care.' + '\n' + go('#lazer', 'Ver as áreas')},
     {k: ['tamanho', 'm2', 'metro', 'planta', 'studio', 'apartamento', 'quarto'], a: () => 'Os Studios Plus têm de 34,92 a 35,00 m² privativos: estar e dormitório integrados, cozinha, banheiro privativo, balcão e bancada de serviços.' + '\n' + go('#studios', 'Ver as plantas')},
     {k: ['invest', 'renda', 'aluguel', 'alugar', 'airbnb', 'rentab', 'locacao', 'temporada', 'retorno', 'lucro'], a: () => 'Na apresentação oficial, o cenário base (diária de R$ 275 e 70% de ocupação) projeta cerca de 1,1% ao mês sobre o investimento com equipagem. É uma projeção, não uma garantia.' + '\n' + go('#investir', 'Simular minha renda')},
-    {k: ['disponi', 'vendid', 'unidades', 'restam', 'sobrou', 'andar'], a: () => 'São 173 unidades: 67 já vendidas e 106 disponíveis na última atualização. Você pode explorar a torre andar por andar.' + '\n' + go('#torre', 'Explorar a torre')},
+    {k: ['disponi', 'vendid', 'unidades', 'restam', 'sobrou', 'andar'], a: () => 'São 173 unidades: 90 já vendidas e 83 disponíveis (atualizado em 16/12/2026). Mais da metade já foi vendida. Você pode explorar a torre andar por andar.' + '\n' + go('#torre', 'Explorar a torre')},
     {k: ['garden', 'quintal', 'jardim'], a: () => 'No 2º pavimento ficam 8 studios, e alguns têm garden privativo. O Edison confirma quais estão disponíveis.'},
     {k: ['construtora', 'quem constroi', 'casa 7', 'incorpor', 'arquitet', 'registro'], a: () => 'Realização e construção da Casa 7, com arquitetura e interiores da VT Arq, de Victor Tomé. Incorporação registrada sob R.03/M.122.224 no CRI de Rio Verde.'},
     {k: ['visita', 'decorado', 'agendar', 'conhecer', 'stand'], a: () => 'Você pode escolher o dia e o período e mandar o pedido pronto para o Edison.' + '\n' + go('#local', 'Agendar visita')},
